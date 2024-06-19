@@ -11,11 +11,12 @@ This wiki page provides an overview of the courses currently being offered. Each
 > * Apply machine learning techniques using Scikit-Learn for predictive modelling
 > * Implement testing framework, manage dependencies with virtual environment
 > * Learn methods to ensure that research and analyses can be reproduced and validated by other 
+<\details>
 
 The lessons that are included as part of this course are: 
 
 <details>
-<summary> 1. Advanced Language Features </summary>
+<summary>Advanced Language Features</summary>
 
 > - Understand the use and significance of docstrings and type hints in Python for better code documentation and type-checking
 > - Utilize introspection to inspect objects, functions, and modules
@@ -34,32 +35,6 @@ The lessons that are included as part of this course are:
 > - Create and activate a virtual environment using `venv`
 > - Use `Conda` to manage environments and packages
 > - Utilize `Pipenv` and `Poetry` for dependency management and virtual environments 
-
-<\details>
-
-<details>
-<summary>Numpy</summary>
-<\details>
-
-<details>
-<summary>Pandas</summary>
-<\details>
-
-<details>
-<summary>Matplotlib</summary>
-<\details>
-
-<details>
-<summary>Scikit-Learn</summary>
-<\details>
-
-<details>
-<summary>Plotly</summary>
-<\details>
-
-<details>
-<summary>Checking and Testing Code</summary>
-<\details>
 
 <\details>
 
