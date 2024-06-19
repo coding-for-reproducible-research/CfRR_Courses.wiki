@@ -10,10 +10,9 @@ This wiki page provides an overview of the courses currently being offered. Each
 - Create a variety of static and interactive visualisations to represent data insights, covering Matplotlib and Plotly
 - Apply machine learning techniques using Scikit-Learn for predictive modelling
 - Implement testing framework, manage dependencies with virtual environment
+- Learn methods to ensure that research and analyses can be reproduced and validated by other
 
-Learn methods to ensure that research and analyses can be reproduced and validated by other
-
-
+The individual lessons that are included within this course are: 
 
 <details>
   <summary> Advanced Language Features - Learning Objectives</summary>
