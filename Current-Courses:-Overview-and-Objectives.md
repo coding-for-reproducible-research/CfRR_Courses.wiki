@@ -13,7 +13,7 @@ This wiki page provides an overview of the courses currently being offered. Each
   - Learn methods to ensure that research and analyses can be reproduced and validated by other 
 
   The lessons that are included within this course are:
-  <div style="margin-left: 100px;">
+  <div style="margin-right: 100px;">
    <details>
      <summary>Advanced Language Features - Learning Objectives</summary>
 
