@@ -26,15 +26,3 @@ The lessons that are included as part of this course are:
 > - Define and use classes in Python, including understanding inheritance and operator overloading
 
 <\details>
-
-<details>
-<summary>Virtual Environments</summary>
-
-> - Understand the importance of using virtual environments in Python development
-> - Differentiate between various tools for managing virtual environments: `venv`, `Conda`, `Pipenv`, and `Poetry`
-> - Create and activate a virtual environment using `venv`
-> - Use `Conda` to manage environments and packages
-> - Utilize `Pipenv` and `Poetry` for dependency management and virtual environments 
-
-<\details>
-
