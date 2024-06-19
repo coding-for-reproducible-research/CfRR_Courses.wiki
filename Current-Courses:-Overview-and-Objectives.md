@@ -13,7 +13,7 @@ This wiki page provides an overview of the courses currently being offered. Each
 
 Learn methods to ensure that research and analyses can be reproduced and validated by other
 
-</details>
+
 
 <details>
   <summary> Advanced Language Features - Learning Objectives</summary>
@@ -24,6 +24,8 @@ Learn methods to ensure that research and analyses can be reproduced and validat
 - Implement useful techniques such as casting and error handling with try-except blocks
 - Create and use lambda functions, list comprehensions, and generator expressions for efficient Python programming
 - Define and use classes in Python, including understanding inheritance and operator overloading
+
+</details>
 
 </details>
 
