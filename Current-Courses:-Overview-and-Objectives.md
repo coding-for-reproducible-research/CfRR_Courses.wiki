@@ -1,3 +1,5 @@
+This wiki page provides an overview of the courses currently being offered. Each course has course objectives that outline its goals in broad statements. There are also learning objectives, which are specific, measurable statements that detail the precise knowledge, skills, attributes, and behaviour that students should be able to demonstrate at the end of a particular lesson. 
+
 <details>
   <summary>Course Objectives</summary>
 
@@ -12,7 +14,7 @@
     <li>Learn methods to ensure that research and analyses can be reproduced and validated by others.</li>
   </ul>
 
-  <details style="margin-left: 20px;">
+  <details style="margin-left: 100px;">
     <summary>Learning Objectives</summary>
 
     <ul>
