@@ -2,7 +2,6 @@ This wiki page provides an overview of the courses currently being offered. Each
 
 <details>
   <summary>Python for Data Analysis - Course Objectives</summary>
-
 - Grasp the fundamentals of Python programming, including data types, control structures, and functions
 - Learn how to load, clean, and manipulate data using Pandas for effective data analysis
 - Learn to use NumPy for numerical operations and handling large datasets efficiently
@@ -14,16 +13,14 @@ This wiki page provides an overview of the courses currently being offered. Each
 
 The individual lessons that are included within this course are: 
 
-<details>
+<details style="margin-left: 20px;">
   <summary> Advanced Language Features - Learning Objectives</summary>
-
 - Understand the use and significance of docstrings and type hints in Python for better code documentation and type-checking
 - Utilize introspection to inspect objects, functions, and modules
 - Apply decorators to modify the behaviour of functions and methods
 - Implement useful techniques such as casting and error handling with try-except blocks
 - Create and use lambda functions, list comprehensions, and generator expressions for efficient Python programming
 - Define and use classes in Python, including understanding inheritance and operator overloading
-
 </details>
 
 </details>
