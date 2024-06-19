@@ -16,12 +16,12 @@ This wiki page provides an overview of the courses currently being offered. Each
     <summary>The lessons that are included within this course are:</summary>
     
     - **Advanced Language Features - Learning Objectives**
-      - Understand the use and significance of docstrings and type hints in Python for better code documentation and type-checking.
-      - Utilize introspection to inspect objects, functions, and modules.
-      - Apply decorators to modify the behaviour of functions and methods.
-      - Implement useful techniques such as casting and error handling with try-except blocks.
-      - Create and use lambda functions, list comprehensions, and generator expressions for efficient Python programming.
-      - Define and use classes in Python, including understanding inheritance and operator overloading.
+       - Understand the use and significance of docstrings and type hints in Python for better code documentation and type-checking.
+       - Utilize introspection to inspect objects, functions, and modules.
+       - Apply decorators to modify the behaviour of functions and methods.
+       - Implement useful techniques such as casting and error handling with try-except blocks.
+       - Create and use lambda functions, list comprehensions, and generator expressions for efficient Python programming.
+       - Define and use classes in Python, including understanding inheritance and operator overloading.
 
   </details>
 
