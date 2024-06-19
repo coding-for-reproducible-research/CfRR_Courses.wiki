@@ -14,7 +14,7 @@ This wiki page provides an overview of the courses currently being offered. Each
     <li>Learn methods to ensure that research and analyses can be reproduced and validated by others.</li>
   </ul>
 
-  <details style="margin-left: 100px;">
+  <details>
     <summary>Learning Objectives</summary>
 
     <ul>
